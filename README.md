@@ -1,5 +1,7 @@
 # rowserve
 
+[![CI](https://github.com/davidpluharik-wq/rowserve/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/davidpluharik-wq/rowserve/actions/workflows/ci.yml)
+
 Embedded SQLite-backed JSON key-value store with TTL, atomic batch writes,
 bearer auth, rate limits and a standard-library HTTP API.
 
