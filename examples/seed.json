@@ -1,0 +1,38 @@
+{
+  "ops": [
+    {
+      "op": "put",
+      "key": "config.region",
+      "value": "eu-west-1"
+    },
+    {
+      "op": "put",
+      "key": "config.retries",
+      "value": 3
+    },
+    {
+      "op": "put",
+      "key": "feature.flags",
+      "value": {
+        "beta": false,
+        "search": true
+      }
+    },
+    {
+      "op": "put",
+      "key": "service.name",
+      "value": "checkout"
+    },
+    {
+      "op": "put",
+      "key": "session:demo",
+      "value": {
+        "user": "demo",
+        "roles": [
+          "reader"
+        ]
+      },
+      "ttl": 315360000
+    }
+  ]
+}

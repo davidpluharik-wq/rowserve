@@ -1,0 +1,12 @@
+{
+  "ops": [
+    {
+      "op": "get",
+      "key": "config.region"
+    },
+    {
+      "op": "get",
+      "key": "feature.flags"
+    }
+  ]
+}
